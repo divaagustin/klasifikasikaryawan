@@ -1,0 +1,49 @@
+services:
+  # 1. AI Engine (FastAPI Python)
+  - type: web
+    name: ai-engine
+    env: python
+    rootDir: ai-engine
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.12
+      - key: AI_ENGINE_KEY
+        generateValue: true
+
+  # 2. Main Web Application (Laravel PHP via Docker)
+  - type: web
+    name: main-web-app
+    env: docker
+    dockerFilePath: Dockerfile
+    dockerContext: .
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+        # Silakan isi variabel ini di dashboard Render setelah pembuatan blueprint dengan key base64 Laravel Anda
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_URL
+        fromDatabase:
+          name: db-karyawan
+          property: connectionString
+      - key: AI_ENGINE_URL
+        fromService:
+          type: web
+          name: ai-engine
+          property: host
+      - key: AI_ENGINE_KEY
+        fromService:
+          type: web
+          name: ai-engine
+          envVarKey: AI_ENGINE_KEY
+
+databases:
+  # 3. PostgreSQL Database
+  - name: db-karyawan
+    plan: free

@@ -1,0 +1,216 @@
+gender;ssc_percentage;ssc_board;hsc_percentage;hsc_board;hsc_subject;degree_percentage;undergrad_degree;work_experience;emp_test_percentage;specialisation;mba_percent;status
+L;67;Swasta;91;Swasta;IPS;2.32;"Sains & Teknologi";Tidak;55;"Pemasaran & SDM";2.35;Layak
+L;79.33;Negeri;78.33;Swasta;IPA;3.1;"Sains & Teknologi";Ya;86.5;"Pemasaran & Keuangan";2.65;Layak
+L;65;Negeri;68;Negeri;Bahasa;2.56;"Ekonomi & Bisnis";Tidak;75;"Pemasaran & Keuangan";2.31;Layak
+L;56;Negeri;52;Negeri;IPA;2.08;"Sains & Teknologi";Tidak;66;"Pemasaran & SDM";2.38;"Tidak Layak"
+L;85.8;Negeri;73.6;Negeri;IPS;2.93;"Ekonomi & Bisnis";Tidak;96.8;"Pemasaran & Keuangan";2.22;Layak
+L;55;Swasta;49.8;Swasta;IPA;2.69;"Sains & Teknologi";Ya;55;"Pemasaran & Keuangan";2.06;"Tidak Layak"
+P;46;Swasta;49.2;Swasta;IPS;3.16;"Ekonomi & Bisnis";Tidak;74.28;"Pemasaran & Keuangan";2.13;"Tidak Layak"
+L;82;Negeri;64;Negeri;IPA;2.64;"Sains & Teknologi";Ya;67;"Pemasaran & Keuangan";2.49;Layak
+L;73;Negeri;79;Negeri;IPS;2.88;"Ekonomi & Bisnis";Tidak;91.34;"Pemasaran & Keuangan";2.45;Layak
+L;58;Negeri;70;Negeri;IPS;2.44;"Ekonomi & Bisnis";Tidak;54;"Pemasaran & Keuangan";2.09;"Tidak Layak"
+L;58;Negeri;61;Negeri;IPS;2.4;"Ekonomi & Bisnis";Ya;62;"Pemasaran & SDM";2.43;Layak
+L;69.6;Negeri;68.4;Negeri;IPS;3.13;"Ekonomi & Bisnis";Ya;60;"Pemasaran & Keuangan";2.55;Layak
+P;47;Negeri;55;Swasta;IPA;2.6;"Ekonomi & Bisnis";Tidak;62;"Pemasaran & SDM";2.6;"Tidak Layak"
+P;77;Negeri;87;Negeri;IPS;2.36;"Ekonomi & Bisnis";Tidak;68;"Pemasaran & Keuangan";2.75;Layak
+L;62;Negeri;47;Negeri;IPS;2;"Ekonomi & Bisnis";Tidak;76;"Pemasaran & SDM";2.2;"Tidak Layak"
+P;65;Negeri;75;Negeri;IPS;2.76;"Ekonomi & Bisnis";Ya;72;"Pemasaran & Keuangan";2.59;Layak
+L;63;Negeri;66.2;Negeri;IPS;2.62;"Ekonomi & Bisnis";Ya;60;"Pemasaran & Keuangan";2.5;Layak
+P;55;Negeri;67;Negeri;IPS;2.56;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & Keuangan";2.69;"Tidak Layak"
+P;63;Negeri;66;Negeri;IPS;2.56;"Ekonomi & Bisnis";Tidak;68;"Pemasaran & SDM";2.56;"Tidak Layak"
+L;60;Swasta;67;Swasta;Bahasa;2.8;"Ekonomi & Bisnis";Ya;50.48;"Pemasaran & Keuangan";3.12;Layak
+L;62;Swasta;65;Swasta;IPS;2.64;"Ekonomi & Bisnis";Tidak;50;"Pemasaran & SDM";2.27;Layak
+P;79;Swasta;76;Swasta;IPS;3.4;"Ekonomi & Bisnis";Tidak;95;"Pemasaran & Keuangan";2.76;Layak
+P;69.8;Swasta;60.8;Swasta;IPA;2.89;"Sains & Teknologi";Tidak;55.53;"Pemasaran & SDM";2.75;Layak
+P;77.4;Swasta;60;Swasta;IPA;2.59;"Sains & Teknologi";Ya;92;"Pemasaran & Keuangan";2.54;Layak
+L;76.5;Swasta;97.7;Swasta;IPA;3.15;"Sains & Teknologi";Tidak;97.4;"Pemasaran & Keuangan";2.96;Layak
+P;52.58;Swasta;54.6;Negeri;IPS;2.01;"Ekonomi & Bisnis";Ya;76;"Pemasaran & Keuangan";2.61;"Tidak Layak"
+L;71;Swasta;79;Swasta;IPS;2.64;"Ekonomi & Bisnis";Ya;94;"Pemasaran & Keuangan";2.3;Layak
+L;63;Swasta;67;Swasta;IPS;2.64;"Ekonomi & Bisnis";Tidak;68;"Pemasaran & SDM";2.31;Layak
+L;76.76;Swasta;76.5;Swasta;IPS;2.7;"Ekonomi & Bisnis";Ya;73.35;"Pemasaran & Keuangan";2.57;Layak
+L;62;Negeri;67;Negeri;IPS;2.32;"Ekonomi & Bisnis";Tidak;77;"Pemasaran & Keuangan";2.05;"Tidak Layak"
+P;64;Negeri;73.5;Negeri;IPS;2.92;"Ekonomi & Bisnis";Tidak;52;"Pemasaran & SDM";2.27;Layak
+P;67;Negeri;53;Negeri;IPA;2.6;"Sains & Teknologi";Tidak;64;"Pemasaran & SDM";2.33;"Tidak Layak"
+P;61;Negeri;81;Negeri;IPS;2.66;"Ekonomi & Bisnis";Tidak;50.89;"Pemasaran & SDM";2.49;Layak
+P;87;Swasta;65;Swasta;IPA;3.24;"Ekonomi & Bisnis";Ya;88;"Pemasaran & Keuangan";2.91;Layak
+L;62;Swasta;51;Swasta;IPA;2.08;Lainnya;Tidak;68.44;"Pemasaran & SDM";2.51;"Tidak Layak"
+P;69;Negeri;78;Negeri;IPS;2.88;"Ekonomi & Bisnis";Tidak;71;"Pemasaran & SDM";2.51;Layak
+L;51;Negeri;44;Negeri;IPS;2.28;"Ekonomi & Bisnis";Tidak;64;"Pemasaran & Keuangan";2.06;"Tidak Layak"
+P;79;Negeri;76;Negeri;IPA;2.62;"Sains & Teknologi";Tidak;58;"Pemasaran & SDM";2.22;Layak
+P;73;Swasta;58;Swasta;IPA;2.64;"Ekonomi & Bisnis";Tidak;53.7;"Pemasaran & SDM";2.27;Layak
+L;81;Swasta;68;Swasta;IPA;2.56;"Sains & Teknologi";Tidak;93;"Pemasaran & Keuangan";2.5;Layak
+P;78;Negeri;77;Swasta;IPS;3.2;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & Keuangan";2.67;Layak
+P;74;Swasta;63.16;Swasta;IPS;2.6;"Ekonomi & Bisnis";Ya;65;"Pemasaran & SDM";2.79;"Tidak Layak"
+L;49;Swasta;39;Negeri;IPA;2.6;Lainnya;Tidak;63;"Pemasaran & Keuangan";2.05;"Tidak Layak"
+L;87;Swasta;87;Swasta;IPS;2.72;"Ekonomi & Bisnis";Tidak;95;"Pemasaran & SDM";2.52;Layak
+P;77;Swasta;73;Swasta;IPS;3.24;"Ekonomi & Bisnis";Ya;89;"Pemasaran & Keuangan";2.79;Layak
+P;76;Negeri;64;Negeri;IPA;2.88;"Sains & Teknologi";Tidak;58;"Pemasaran & SDM";2.66;"Tidak Layak"
+P;70.89;Swasta;71.98;Swasta;IPA;2.62;"Ekonomi & Bisnis";Tidak;68;"Pemasaran & SDM";2.87;"Tidak Layak"
+L;63;Negeri;60;Negeri;IPS;2.28;"Ekonomi & Bisnis";Ya;78;"Pemasaran & Keuangan";2.18;Layak
+L;63;Swasta;62;Swasta;IPS;2.72;"Ekonomi & Bisnis";Tidak;64;"Pemasaran & Keuangan";2.5;Layak
+P;50;Swasta;37;Swasta;Bahasa;2.08;Lainnya;Tidak;65;"Pemasaran & SDM";2.24;"Tidak Layak"
+P;75.2;Negeri;73.2;Negeri;IPA;2.74;"Ekonomi & Bisnis";Tidak;65;"Pemasaran & SDM";2.52;Layak
+L;54.4;Negeri;61.12;Negeri;IPS;2.25;"Ekonomi & Bisnis";Tidak;67;"Pemasaran & SDM";2.51;"Tidak Layak"
+P;40.89;Swasta;45.83;Swasta;IPS;2.12;"Ekonomi & Bisnis";Tidak;71.2;"Pemasaran & SDM";2.62;"Tidak Layak"
+L;80;Swasta;70;Swasta;IPA;2.88;"Sains & Teknologi";Tidak;87;"Pemasaran & SDM";2.84;Layak
+P;74;Negeri;60;Swasta;IPA;2.76;"Ekonomi & Bisnis";Tidak;78;"Pemasaran & SDM";2.62;Layak
+L;60.4;Negeri;66.6;Swasta;IPA;2.6;"Ekonomi & Bisnis";Tidak;71;"Pemasaran & SDM";2.11;Layak
+L;63;Swasta;71.4;Swasta;IPS;2.46;"Ekonomi & Bisnis";Tidak;68;"Pemasaran & Keuangan";2.68;Layak
+L;68;Negeri;76;Negeri;IPS;2.96;"Ekonomi & Bisnis";Tidak;80;"Pemasaran & Keuangan";2.54;Layak
+L;74;Negeri;62;Swasta;IPA;2.72;"Ekonomi & Bisnis";Tidak;74;"Pemasaran & Keuangan";2.32;Layak
+L;52.6;Negeri;65.58;Swasta;IPA;2.88;"Sains & Teknologi";Tidak;57.6;"Pemasaran & Keuangan";2.27;Layak
+L;74;Negeri;70;Negeri;IPA;2.88;"Ekonomi & Bisnis";Ya;60;"Pemasaran & Keuangan";2.29;Layak
+L;84.2;Negeri;73.4;Negeri;IPS;2.68;"Ekonomi & Bisnis";Tidak;61.6;"Pemasaran & Keuangan";2.5;Layak
+P;86.5;Swasta;64.2;Swasta;IPA;2.7;"Sains & Teknologi";Tidak;59;"Pemasaran & Keuangan";2.39;Layak
+L;61;Swasta;70;Swasta;IPS;2.56;"Ekonomi & Bisnis";Tidak;68.5;"Pemasaran & SDM";2.38;"Tidak Layak"
+L;80;Swasta;73;Swasta;IPS;3;"Ekonomi & Bisnis";Tidak;61;"Pemasaran & Keuangan";2.35;Layak
+L;54;Swasta;47;Swasta;IPA;2.28;"Ekonomi & Bisnis";Tidak;89.69;"Pemasaran & SDM";2.28;"Tidak Layak"
+L;83;Swasta;74;Swasta;IPA;2.64;"Ekonomi & Bisnis";Tidak;68.92;"Pemasaran & SDM";2.34;Layak
+L;80.92;Swasta;78.5;Swasta;IPS;2.68;"Ekonomi & Bisnis";Tidak;68.71;"Pemasaran & Keuangan";2.44;Layak
+P;69.7;Negeri;47;Negeri;IPS;2.91;"Sains & Teknologi";Tidak;79;"Pemasaran & SDM";2.37;"Tidak Layak"
+L;73;Negeri;73;Negeri;IPA;2.64;"Sains & Teknologi";Ya;70;"Pemasaran & Keuangan";2.72;Layak
+L;82;Swasta;61;Swasta;IPA;2.48;"Sains & Teknologi";Tidak;89;"Pemasaran & Keuangan";2.62;Layak
+L;75;Swasta;70.29;Swasta;IPS;2.84;"Ekonomi & Bisnis";Tidak;95;"Pemasaran & Keuangan";2.68;Layak
+L;84.86;Swasta;67;Swasta;IPA;3.12;"Ekonomi & Bisnis";Tidak;95.5;"Pemasaran & Keuangan";2.74;Layak
+L;64.6;Negeri;83.83;Swasta;IPS;2.87;"Ekonomi & Bisnis";Tidak;86;"Pemasaran & Keuangan";2.39;Layak
+L;56.6;Negeri;64.8;Negeri;IPS;2.81;"Ekonomi & Bisnis";Tidak;84.27;"Pemasaran & Keuangan";2.69;Layak
+P;59;Negeri;62;Swasta;IPS;3.1;"Ekonomi & Bisnis";Tidak;74;"Pemasaran & SDM";2.68;"Tidak Layak"
+P;66.5;Swasta;70.4;Negeri;Bahasa;2.88;"Ekonomi & Bisnis";Tidak;61;"Pemasaran & Keuangan";2.57;Layak
+L;64;Swasta;80;Swasta;IPA;2.6;"Sains & Teknologi";Ya;69;"Pemasaran & Keuangan";2.31;Layak
+L;84;Swasta;90.9;Swasta;IPA;2.58;"Sains & Teknologi";Tidak;86.04;"Pemasaran & Keuangan";2.38;Layak
+P;69;Negeri;62;Negeri;IPA;2.64;"Sains & Teknologi";Tidak;75;"Pemasaran & SDM";2.72;"Tidak Layak"
+P;69;Swasta;62;Swasta;IPS;2.76;"Ekonomi & Bisnis";Ya;67;"Pemasaran & SDM";2.49;Layak
+L;81.7;Swasta;63;Swasta;IPA;2.68;"Ekonomi & Bisnis";Ya;86;"Pemasaran & Keuangan";2.81;Layak
+L;63;Negeri;67;Negeri;IPS;2.96;"Ekonomi & Bisnis";Tidak;82;"Pemasaran & Keuangan";2.42;"Tidak Layak"
+L;84;Swasta;79;Swasta;IPA;2.72;"Sains & Teknologi";Ya;84;"Pemasaran & Keuangan";2.67;Layak
+L;70;Negeri;63;Swasta;IPA;2.8;"Sains & Teknologi";Ya;55;"Pemasaran & Keuangan";2.48;Layak
+P;83.84;Swasta;89.83;Swasta;IPS;3.09;"Ekonomi & Bisnis";Ya;78.74;"Pemasaran & Keuangan";3.05;Layak
+L;62;Swasta;63;Swasta;IPS;2.56;"Ekonomi & Bisnis";Tidak;67;"Pemasaran & Keuangan";2.28;Layak
+L;59.6;Negeri;51;Negeri;IPA;2.4;Lainnya;Tidak;75;"Pemasaran & SDM";2.36;"Tidak Layak"
+P;66;Negeri;62;Negeri;IPS;2.92;"Ekonomi & Bisnis";Tidak;58;"Pemasaran & SDM";2.57;Layak
+P;84;Swasta;75;Swasta;IPA;2.76;"Sains & Teknologi";Ya;62;"Pemasaran & SDM";2.49;Layak
+P;85;Swasta;90;Swasta;IPS;3.28;"Ekonomi & Bisnis";Tidak;92;"Pemasaran & Keuangan";2.72;Layak
+L;52;Negeri;57;Negeri;IPS;2.03;"Ekonomi & Bisnis";Tidak;67;"Pemasaran & SDM";2.51;"Tidak Layak"
+P;60.23;Negeri;69;Negeri;IPA;2.64;"Ekonomi & Bisnis";Tidak;72;"Pemasaran & Keuangan";2.38;Layak
+L;52;Negeri;62;Negeri;IPS;2.16;"Ekonomi & Bisnis";Tidak;72;"Pemasaran & SDM";2.22;"Tidak Layak"
+L;58;Negeri;62;Negeri;IPS;2.56;"Ekonomi & Bisnis";Tidak;53.88;"Pemasaran & Keuangan";2.2;Layak
+L;73;Negeri;78;Swasta;IPS;2.6;"Ekonomi & Bisnis";Ya;95.46;"Pemasaran & Keuangan";2.49;Layak
+P;76;Negeri;70;Negeri;IPA;3.04;"Ekonomi & Bisnis";Ya;66;"Pemasaran & Keuangan";2.58;Layak
+P;70.5;Negeri;62.5;Swasta;IPS;2.44;"Ekonomi & Bisnis";Tidak;93.91;"Pemasaran & Keuangan";2.76;"Tidak Layak"
+P;69;Negeri;73;Negeri;IPS;2.6;"Ekonomi & Bisnis";Tidak;70;"Pemasaran & Keuangan";2.29;Layak
+L;54;Negeri;82;Swasta;IPS;2.52;"Sains & Teknologi";Tidak;50;"Pemasaran & Keuangan";2.38;"Tidak Layak"
+P;45;Swasta;57;Swasta;IPS;2.32;"Ekonomi & Bisnis";Ya;56.39;"Pemasaran & SDM";2.6;"Tidak Layak"
+L;63;Negeri;72;Negeri;IPS;2.72;"Ekonomi & Bisnis";Tidak;78;"Pemasaran & SDM";2.42;Layak
+P;77;Swasta;61;Swasta;IPS;2.72;"Ekonomi & Bisnis";Ya;57.5;"Pemasaran & Keuangan";2.45;Layak
+L;73;Negeri;78;Negeri;IPA;2.92;"Sains & Teknologi";Ya;85;"Pemasaran & SDM";2.63;Layak
+L;69;Negeri;63;Swasta;IPA;2.6;"Ekonomi & Bisnis";Ya;55;"Pemasaran & SDM";2.33;Layak
+L;59;Negeri;64;Swasta;IPA;2.32;"Sains & Teknologi";Tidak;85;"Pemasaran & SDM";2.21;"Tidak Layak"
+L;61.08;Swasta;50;Swasta;IPA;2.16;"Sains & Teknologi";Tidak;71;"Pemasaran & Keuangan";2.63;"Tidak Layak"
+L;82;Swasta;90;Swasta;IPS;3.32;"Ekonomi & Bisnis";Tidak;80;"Pemasaran & SDM";2.94;Layak
+L;61;Negeri;82;Negeri;IPS;2.76;"Ekonomi & Bisnis";Tidak;84;"Pemasaran & Keuangan";2.33;Layak
+L;52;Negeri;63;Swasta;IPA;2.6;"Sains & Teknologi";Ya;86;"Pemasaran & SDM";2.24;"Tidak Layak"
+P;69.5;Negeri;70;Negeri;IPA;2.88;"Sains & Teknologi";Tidak;57.2;"Pemasaran & SDM";2.19;Layak
+L;51;Swasta;54;Swasta;IPA;2.44;"Sains & Teknologi";Tidak;60;"Pemasaran & SDM";2.43;"Tidak Layak"
+L;58;Swasta;61;Swasta;IPS;2.44;"Ekonomi & Bisnis";Tidak;58;"Pemasaran & SDM";2.16;Layak
+P;73.96;Swasta;79;Swasta;IPS;2.68;"Ekonomi & Bisnis";Tidak;72.15;"Pemasaran & Keuangan";2.52;Layak
+L;65;Negeri;68;Swasta;IPA;2.76;"Ekonomi & Bisnis";Tidak;53.7;"Pemasaran & SDM";2.2;Layak
+P;73;Swasta;63;Swasta;IPA;2.64;"Ekonomi & Bisnis";Tidak;89;"Pemasaran & Keuangan";2.42;Layak
+L;68.2;Negeri;72.8;Negeri;IPS;2.66;"Ekonomi & Bisnis";Ya;96;"Pemasaran & Keuangan";2.83;Layak
+L;77;Swasta;75;Swasta;IPA;2.92;"Sains & Teknologi";Tidak;80;"Pemasaran & Keuangan";2.68;Layak
+L;76;Negeri;80;Negeri;IPA;3.12;"Sains & Teknologi";Ya;97;"Pemasaran & SDM";2.82;Layak
+L;60.8;Negeri;68.4;Negeri;IPS;2.58;"Ekonomi & Bisnis";Ya;82.66;"Pemasaran & Keuangan";2.57;Layak
+L;58;Swasta;40;Swasta;IPA;2.36;"Ekonomi & Bisnis";Tidak;73;"Pemasaran & SDM";2.35;"Tidak Layak"
+P;64;Negeri;67;Swasta;IPA;2.78;"Sains & Teknologi";Ya;55.67;"Pemasaran & SDM";2.86;Layak
+P;66.5;Negeri;66.8;Negeri;Bahasa;2.77;"Ekonomi & Bisnis";Ya;80.4;"Pemasaran & Keuangan";2.84;Layak
+L;74;Swasta;59;Swasta;IPS;2.92;"Ekonomi & Bisnis";Ya;60;"Pemasaran & SDM";2.27;Layak
+L;67;Negeri;71;Negeri;IPA;2.57;Lainnya;Ya;64;"Pemasaran & SDM";2.45;Layak
+P;84;Negeri;73;Negeri;IPS;2.92;"Ekonomi & Bisnis";Tidak;75;"Pemasaran & Keuangan";2.93;Layak
+P;79;Swasta;61;Swasta;IPA;3.02;"Sains & Teknologi";Ya;70;"Pemasaran & Keuangan";2.73;Layak
+P;72;Swasta;60;Swasta;IPA;2.76;"Ekonomi & Bisnis";Tidak;55.5;"Pemasaran & SDM";2.34;Layak
+L;80.4;Negeri;73.4;Negeri;IPA;3.11;"Sains & Teknologi";Ya;81.2;"Pemasaran & SDM";3.05;Layak
+L;76.7;Negeri;89.7;Swasta;IPS;2.64;"Ekonomi & Bisnis";Ya;90;"Pemasaran & Keuangan";2.74;Layak
+L;62;Negeri;65;Swasta;IPS;2.4;"Ekonomi & Bisnis";Tidak;84;"Pemasaran & Keuangan";2.57;"Tidak Layak"
+P;74.9;Swasta;57;Swasta;IPA;2.48;Lainnya;Ya;80;"Pemasaran & Keuangan";2.43;Layak
+L;67;Swasta;68;Swasta;IPS;2.56;"Ekonomi & Bisnis";Ya;74.4;"Pemasaran & SDM";2.14;Layak
+L;73;Negeri;64;Swasta;IPS;3.08;"Ekonomi & Bisnis";Ya;65;"Pemasaran & SDM";2.44;Layak
+P;77.44;Negeri;92;Swasta;IPS;2.88;"Ekonomi & Bisnis";Ya;94;"Pemasaran & Keuangan";2.69;Layak
+P;72;Negeri;56;Swasta;IPA;2.76;"Ekonomi & Bisnis";Tidak;55.6;"Pemasaran & SDM";2.63;Layak
+P;47;Negeri;59;Negeri;Bahasa;2.56;"Ekonomi & Bisnis";Tidak;78;"Pemasaran & Keuangan";2.46;"Tidak Layak"
+L;67;Swasta;63;Negeri;IPS;2.88;"Ekonomi & Bisnis";Tidak;56;"Pemasaran & SDM";2.42;Layak
+P;82;Swasta;64;Swasta;IPA;2.92;"Sains & Teknologi";Ya;96;"Pemasaran & Keuangan";2.87;Layak
+L;77;Negeri;70;Negeri;IPS;2.36;"Ekonomi & Bisnis";Ya;58;"Pemasaran & Keuangan";2.18;Layak
+L;65;Negeri;64.8;Swasta;IPS;2.78;"Ekonomi & Bisnis";Ya;56;"Pemasaran & Keuangan";2.28;Layak
+L;66;Negeri;64;Negeri;IPA;2.4;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & SDM";2.48;"Tidak Layak"
+L;85;Negeri;60;Swasta;IPA;2.94;"Sains & Teknologi";Ya;60;"Pemasaran & Keuangan";2.45;Layak
+L;77.67;Swasta;64.89;Swasta;IPS;2.83;"Ekonomi & Bisnis";Tidak;89;"Pemasaran & Keuangan";2.42;Layak
+L;52;Swasta;50;Swasta;Bahasa;2.44;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & Keuangan";2.34;"Tidak Layak"
+L;89.4;Swasta;65.66;Swasta;IPA;2.85;"Sains & Teknologi";Tidak;72;"Pemasaran & SDM";2.53;Layak
+L;62;Negeri;63;Swasta;IPA;2.64;"Ekonomi & Bisnis";Tidak;85;"Pemasaran & SDM";2.21;Layak
+L;70;Negeri;74;Negeri;IPS;2.6;"Ekonomi & Bisnis";Tidak;83;"Pemasaran & Keuangan";2.49;Layak
+P;77;Negeri;86;Negeri;Bahasa;2.24;Lainnya;Tidak;57;"Pemasaran & Keuangan";2.56;Layak
+L;44;Negeri;58;Negeri;Bahasa;2.2;"Ekonomi & Bisnis";Ya;64.25;"Pemasaran & SDM";2.34;"Tidak Layak"
+L;71;Negeri;58.66;Negeri;IPA;2.32;"Sains & Teknologi";Ya;56;"Pemasaran & Keuangan";2.45;Layak
+L;65;Negeri;65;Negeri;IPS;3;"Ekonomi & Bisnis";Tidak;83;"Pemasaran & Keuangan";2.35;Layak
+P;75.4;Swasta;60.5;Negeri;IPA;3.36;"Sains & Teknologi";Tidak;98;"Pemasaran & Keuangan";2.61;Layak
+L;49;Swasta;59;Swasta;IPA;2.6;"Sains & Teknologi";Ya;86;"Pemasaran & Keuangan";2.5;Layak
+L;53;Negeri;63;Swasta;IPA;2.4;"Ekonomi & Bisnis";Ya;70;"Pemasaran & Keuangan";2.13;Layak
+L;51.57;Swasta;74.66;Swasta;IPS;2.4;"Ekonomi & Bisnis";Ya;56.15;"Pemasaran & SDM";2.64;"Tidak Layak"
+L;84.2;Negeri;69.4;Negeri;IPA;2.6;"Sains & Teknologi";Ya;80;"Pemasaran & SDM";2.11;Layak
+L;66.5;Negeri;62.5;Negeri;IPS;2.44;"Ekonomi & Bisnis";Tidak;93.4;"Pemasaran & Keuangan";2.2;Layak
+L;67;Swasta;63;Swasta;IPA;2.56;"Sains & Teknologi";Tidak;60;"Pemasaran & Keuangan";2.47;"Tidak Layak"
+L;52;Negeri;49;Swasta;IPS;2.32;"Ekonomi & Bisnis";Tidak;62;"Pemasaran & SDM";2.42;"Tidak Layak"
+L;87;Negeri;74;Negeri;IPA;2.6;"Sains & Teknologi";Ya;75;"Pemasaran & SDM";2.89;Layak
+L;55.6;Swasta;51;Swasta;IPS;2.3;"Ekonomi & Bisnis";Tidak;57.63;"Pemasaran & SDM";2.51;"Tidak Layak"
+L;74.2;Negeri;87.6;Swasta;IPS;3.09;"Ekonomi & Bisnis";Ya;75.2;"Pemasaran & Keuangan";2.64;Layak
+L;63;Swasta;67;Swasta;IPA;2.56;"Sains & Teknologi";Tidak;75;"Pemasaran & Keuangan";2.66;Layak
+P;67.16;Negeri;72.5;Negeri;IPS;2.53;"Ekonomi & Bisnis";Tidak;53.04;"Pemasaran & Keuangan";2.62;Layak
+P;63.3;Negeri;78.33;Swasta;IPS;2.96;"Ekonomi & Bisnis";Tidak;80;"Pemasaran & Keuangan";2.98;"Tidak Layak"
+L;62;Swasta;62;Swasta;IPS;2.4;"Ekonomi & Bisnis";Ya;63;"Pemasaran & SDM";2.1;Layak
+L;67.9;Swasta;62;Swasta;IPA;2.68;"Sains & Teknologi";Ya;58.1;"Pemasaran & Keuangan";3.03;"Tidak Layak"
+P;48;Negeri;51;Negeri;IPS;2.32;"Ekonomi & Bisnis";Ya;60;"Pemasaran & SDM";2.35;"Tidak Layak"
+L;59.96;Swasta;42.16;Swasta;IPA;2.45;"Sains & Teknologi";Tidak;54.48;"Pemasaran & SDM";2.62;"Tidak Layak"
+P;63.4;Swasta;67.2;Swasta;IPS;2.4;"Ekonomi & Bisnis";Tidak;58.06;"Pemasaran & SDM";2.77;"Tidak Layak"
+L;80;Swasta;80;Swasta;IPS;2.88;"Ekonomi & Bisnis";Ya;63.79;"Pemasaran & Keuangan";2.64;Layak
+L;73;Swasta;58;Swasta;IPS;2.24;"Ekonomi & Bisnis";Tidak;84;"Pemasaran & SDM";2.11;Layak
+P;52;Swasta;52;Swasta;IPA;2.2;"Sains & Teknologi";Tidak;67;"Pemasaran & SDM";2.37;"Tidak Layak"
+L;73.24;Swasta;50.83;Swasta;IPA;2.57;"Sains & Teknologi";Ya;64;"Pemasaran & Keuangan";2.65;Layak
+L;63;Swasta;62;Swasta;IPA;2.6;"Sains & Teknologi";Tidak;87.5;"Pemasaran & SDM";2.43;"Tidak Layak"
+P;59;Negeri;60;Swasta;IPS;2.24;"Ekonomi & Bisnis";Tidak;55;"Pemasaran & SDM";2.32;Layak
+P;73;Negeri;97;Swasta;IPS;3.16;"Ekonomi & Bisnis";Ya;89;"Pemasaran & Keuangan";2.83;Layak
+L;68;Swasta;56;Swasta;IPA;2.72;"Sains & Teknologi";Tidak;73;"Pemasaran & SDM";2.72;Layak
+P;77.8;Negeri;64;Negeri;IPA;2.57;"Sains & Teknologi";Tidak;75.5;"Pemasaran & SDM";2.89;"Tidak Layak"
+L;65;Negeri;71.5;Swasta;IPS;2.51;"Ekonomi & Bisnis";Ya;57;"Pemasaran & Keuangan";2.26;Layak
+L;62;Negeri;60.33;Swasta;IPA;2.57;"Sains & Teknologi";Tidak;63;"Pemasaran & SDM";2.4;"Tidak Layak"
+L;52;Swasta;65;Swasta;Bahasa;2.28;Lainnya;Ya;75;"Pemasaran & Keuangan";2.39;"Tidak Layak"
+L;65;Negeri;77;Negeri;IPS;2.76;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & SDM";2.47;Layak
+P;56.28;Swasta;62.83;Swasta;IPS;2.39;"Ekonomi & Bisnis";Tidak;60;"Pemasaran & SDM";2.29;"Tidak Layak"
+P;88;Negeri;72;Negeri;IPA;3.12;Lainnya;Tidak;82;"Pemasaran & SDM";2.86;Layak
+P;52;Negeri;64;Negeri;IPS;2.44;"Ekonomi & Bisnis";Tidak;55;"Pemasaran & Keuangan";2.52;"Tidak Layak"
+L;78.5;Negeri;65.5;Negeri;IPA;2.68;"Sains & Teknologi";Ya;95;"Pemasaran & Keuangan";2.59;Layak
+L;61.8;Swasta;47;Swasta;IPS;2.18;"Ekonomi & Bisnis";Tidak;57;"Pemasaran & Keuangan";2.25;"Tidak Layak"
+P;54;Negeri;77.6;Swasta;IPS;2.77;"Ekonomi & Bisnis";Tidak;95.65;"Pemasaran & Keuangan";2.68;"Tidak Layak"
+P;64;Swasta;70.2;Negeri;IPS;2.44;"Ekonomi & Bisnis";Tidak;50;"Pemasaran & Keuangan";2.5;"Tidak Layak"
+L;67;Swasta;61;Negeri;IPA;2.88;"Ekonomi & Bisnis";Tidak;72;"Pemasaran & Keuangan";2.44;Layak
+L;65.2;Negeri;61.4;Negeri;IPS;2.59;"Ekonomi & Bisnis";Ya;93.4;"Pemasaran & Keuangan";2.29;Layak
+P;60;Negeri;63;Negeri;Bahasa;2.24;Lainnya;Ya;80;"Pemasaran & SDM";2.27;Layak
+L;52;Swasta;55;Swasta;IPS;2.25;"Ekonomi & Bisnis";Tidak;59;"Pemasaran & Keuangan";2.59;"Tidak Layak"
+L;66;Negeri;76;Negeri;IPS;2.88;"Ekonomi & Bisnis";Ya;84;"Pemasaran & SDM";2.36;Layak
+L;72;Swasta;63;Swasta;IPA;3.1;"Sains & Teknologi";Ya;78;"Pemasaran & Keuangan";2.18;Layak
+P;83.96;Swasta;53;Swasta;IPA;3.64;"Sains & Teknologi";Tidak;59.32;"Pemasaran & SDM";2.79;Layak
+P;67;Negeri;70;Negeri;IPS;2.6;Lainnya;Tidak;88;"Pemasaran & SDM";2.88;"Tidak Layak"
+L;69;Swasta;65;Swasta;IPS;2.28;"Ekonomi & Bisnis";Tidak;73;"Pemasaran & SDM";2.23;Layak
+L;69;Swasta;60;Swasta;IPS;2.6;"Ekonomi & Bisnis";Tidak;87.55;"Pemasaran & Keuangan";2.11;Layak
+L;54.2;Negeri;63;Swasta;IPA;2.32;"Ekonomi & Bisnis";Tidak;79;"Pemasaran & SDM";2.34;"Tidak Layak"
+L;70;Negeri;63;Negeri;IPA;2.64;"Sains & Teknologi";Tidak;61.28;"Pemasaran & SDM";2.4;Layak
+L;55.68;Swasta;61.33;Swasta;IPS;2.27;"Ekonomi & Bisnis";Tidak;66;"Pemasaran & SDM";2.33;Layak
+P;74;Swasta;73;Swasta;IPS;2.92;"Ekonomi & Bisnis";Ya;80;"Pemasaran & Keuangan";2.71;Layak
+L;61;Swasta;62;Swasta;IPS;2.6;"Ekonomi & Bisnis";Tidak;62;"Pemasaran & Keuangan";2.27;Layak
+L;41;Negeri;42;Negeri;IPA;2.4;"Ekonomi & Bisnis";Tidak;97;"Pemasaran & Keuangan";2.14;"Tidak Layak"
+L;83.33;Negeri;78;Swasta;IPS;2.44;"Ekonomi & Bisnis";Ya;88.56;"Pemasaran & Keuangan";2.86;Layak
+P;43;Negeri;60;Swasta;IPA;2.6;"Ekonomi & Bisnis";Tidak;92.66;"Pemasaran & SDM";2.52;"Tidak Layak"
+L;62;Negeri;72;Negeri;IPS;2.6;"Ekonomi & Bisnis";Tidak;67;"Pemasaran & Keuangan";2.26;Layak
+L;80.6;Swasta;82;Swasta;IPS;3.1;"Ekonomi & Bisnis";Tidak;91;"Pemasaran & Keuangan";2.98;Layak
+L;58;Swasta;60;Swasta;IPA;2.88;"Sains & Teknologi";Tidak;74;"Pemasaran & Keuangan";2.14;Layak
+L;67;Swasta;67;Swasta;IPS;2.92;"Ekonomi & Bisnis";Ya;59;"Pemasaran & Keuangan";2.79;Layak
+P;74;Swasta;66;Swasta;IPS;2.32;"Ekonomi & Bisnis";Tidak;70;"Pemasaran & SDM";2.41;Layak
+L;62;Negeri;58;Swasta;IPA;2.12;"Ekonomi & Bisnis";Tidak;89;"Pemasaran & SDM";2.41;"Tidak Layak"
